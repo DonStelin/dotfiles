@@ -25,7 +25,7 @@ vim.pack.add({
   "https://github.com/stevearc/oil.nvim",
   "https://github.com/stevearc/quicker.nvim",
   "https://github.com/windwp/nvim-autopairs",
-  { src = "https://github.com/saghen/blink.cmp", version = vim.version.range("2.*") },
+  { src = "https://github.com/saghen/blink.cmp", version = vim.version.range("1.*") },
 })
 
 require("options")
